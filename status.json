@@ -1,11 +1,11 @@
 [
   {
     "com.arab.cup": {
-      "ads_list": ["zz"],
-      "am_ba": "",
-      "am_in": "",
-      "am_na": "",
-      "app_id": "",
+      "ads_list": ["am"],
+      "am_ba": "ca-app-pub-3879171575905497/2091853319",
+      "am_in": "ca-app-pub-3879171575905497/8827430868",
+      "am_na": "ca-app-pub-3879171575905497/5710312930",
+      "app_id": "ca-app-pub-3879171575905497~5252369121",
 
       "interval": 50000,
       "is_id": "",
